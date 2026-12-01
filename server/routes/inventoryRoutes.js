@@ -1,11 +1,11 @@
 import express from 'express';
-import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import csv from 'csv-parser';
 import { format } from '@fast-csv/format';
 import Transaction from '../models/Transaction.js';
+import { addTransaction, calculateHash } from '../blockchain.js';
 
 const router = express.Router();
 
@@ -14,14 +14,6 @@ const __dirname = path.dirname(__filename);
 // const CSV_PATH = "D:/Final_year_project/retail-analytics-backend/data/inventory_transactions.csv";
 const CSV_PATH = path.join(__dirname, '../../reatail-anaytics-backend/data/inventory_data.csv',);
 const TRANSACTIONS_CSV_PATH ="D:/Final_year_project/retail-analytics-backend/data/inventory_transactions.csv";
-// Helper function to calculate SHA-256 block hash
-function calculateHash(index, previousHash, timestamp, data) {
-	return crypto
-		.createHash('sha256')
-		.update(index + previousHash + timestamp + JSON.stringify(data))
-		.digest('hex');
-}
-
 // Helper to look up Product Name from CSV matching your exact headers
 function findProductNameFromCSV(productId) {
 	return new Promise((resolve) => {
@@ -88,37 +80,16 @@ router.post('/update-stock', async (req, res) => {
 		const productName =
 			providedName || csvProductName || `Product ${productId}`;
 
-		// 2. Fetch latest block from MongoDB to maintain chain linkage
-		const lastBlock = await Transaction.findOne().sort({ blockIndex: -1 });
-
-		const blockIndex = lastBlock ? lastBlock.blockIndex + 1 : 1;
-		const previousHash = lastBlock ? lastBlock.hash : '0';
-		const timestamp = new Date().toISOString();
-
-		const blockData = {
+		// 2. Append to the hash-linked ledger through the single ledger module,
+		//    so the stored hash always matches what verifyBlockchain() recomputes.
+		const newTransaction = await addTransaction({
 			productId,
 			productName,
-			quantityDelta: parseInt(quantityDelta),
+			quantityDelta,
 			reason,
 			updatedBy,
-		};
-
-		const hash = calculateHash(blockIndex, previousHash, timestamp, blockData);
-
-		// 3. Save new Block with productName to MongoDB
-		const newTransaction = new Transaction({
-			blockIndex,
-			timestamp,
-			productId,
-			productName,
-			quantityDelta: parseInt(quantityDelta),
-			reason,
-			updatedBy,
-			previousHash,
-			hash,
 		});
-
-		await newTransaction.save();
+		const hash = newTransaction.hash;
 
 		// 4. Sync updated stock quantity in CSV
 		let records = [];
@@ -184,30 +155,9 @@ router.get('/transactions', async (req, res) => {
 	}
 });
 
-// POST: One-time endpoint to backfill past MongoDB transactions
-router.post('/backfill-names', async (req, res) => {
-	try {
-		const transactions = await Transaction.find();
-		let updatedCount = 0;
-
-		for (const tx of transactions) {
-			const name = await findProductNameFromCSV(tx.productId);
-			if (name) {
-				tx.productName = name;
-				await tx.save();
-				updatedCount++;
-			}
-		}
-
-		res.json({
-			success: true,
-			message: `Updated ${updatedCount} transactions with product names.`,
-		});
-	} catch (err) {
-		res.status(500).json({ success: false, error: err.message });
-	}
-});
-
+// NOTE: the former /backfill-names endpoint was removed. productName is part of
+// the hashed ledger content, so editing it on stored entries breaks verification.
+// Resolve names before an entry is written (see /update-stock) instead.
 
 router.post("/import-transactions-csv", async (req, res) => {
   try {
@@ -275,15 +225,16 @@ router.post("/import-transactions-csv", async (req, res) => {
         updatedBy,
       };
 
-      const hash = crypto
-        .createHash("sha256")
-        .update(
-          blockIndex +
-            previousHash +
-            timestamp +
-            JSON.stringify(data)
-        )
-        .digest("hex");
+      const hash = calculateHash({
+        blockIndex,
+        timestamp,
+        productId,
+        productName,
+        quantityDelta,
+        reason,
+        updatedBy,
+        previousHash,
+      });
 
       const transaction = new Transaction({
         transactionId,
