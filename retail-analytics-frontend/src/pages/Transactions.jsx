@@ -194,10 +194,16 @@ export default function Transactions() {
                     <th className="p-4">Block Hash</th>
                   </tr>
                 </thead>
-
+                
                 <tbody className="divide-y divide-slate-200 text-sm">
                   {logs.length > 0 ? (
-                    logs.map((tx, index) => {
+                    [...logs]
+                      .sort(
+                        (a, b) =>
+                          (Number(b.blockIndex) || 0) -
+                          (Number(a.blockIndex) || 0)
+                      )
+                      .map((tx, index) => {
                       const quantity = Number(tx.quantityDelta) || 0;
 
                       return (
@@ -212,6 +218,8 @@ export default function Transactions() {
                           <td className="p-4 font-medium text-slate-800">
                             {tx.productName || "N/A"}
                           </td>
+                          
+      
 
                           <td className="p-4 font-mono text-slate-500">
                             {tx.productId || "N/A"}
