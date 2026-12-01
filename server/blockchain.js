@@ -3,7 +3,7 @@ import Transaction from './models/Transaction.js';
 
 const GENESIS_HASH = '0';
 
-function calculateHash(block) {
+export function calculateHash(block) {
 	const blockData = JSON.stringify({
 		blockIndex: block.blockIndex,
 		timestamp: block.timestamp,
