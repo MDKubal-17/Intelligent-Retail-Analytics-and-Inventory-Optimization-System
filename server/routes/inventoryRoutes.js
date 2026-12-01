@@ -147,7 +147,7 @@ router.post('/update-stock', async (req, res) => {
 // GET: Fetch all transactions from MongoDB for UI
 router.get('/transactions', async (req, res) => {
 	try {
-		const transactions = await Transaction.find().sort({ timestamp: -1 });
+		const transactions = await Transaction.find().sort({ blockIndex: -1 });
 
 		res.status(200).json({ success: true, data: transactions });
 	} catch (err) {
