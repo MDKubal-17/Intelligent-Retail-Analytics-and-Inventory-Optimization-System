@@ -1,0 +1,128 @@
+{
+  "n": 1000,
+  "trials": 500,
+  "seed": 42,
+  "node": "v22.14.0",
+  "results": [
+    {
+      "scenario": "Edit quantity (hash not updated)",
+      "trials": 500,
+      "detected": 500,
+      "detectionRate": 1,
+      "correctlyLocated": 500,
+      "anchorDetected": 0,
+      "anchorRate": 0,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Edit reason text (hash not updated)",
+      "trials": 500,
+      "detected": 500,
+      "detectionRate": 1,
+      "correctlyLocated": 500,
+      "anchorDetected": 0,
+      "anchorRate": 0,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Edit product ID (hash not updated)",
+      "trials": 500,
+      "detected": 500,
+      "detectionRate": 1,
+      "correctlyLocated": 500,
+      "anchorDetected": 0,
+      "anchorRate": 0,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Edit entry and recompute its own hash",
+      "trials": 500,
+      "detected": 500,
+      "detectionRate": 1,
+      "correctlyLocated": 500,
+      "anchorDetected": 0,
+      "anchorRate": 0,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Edit LAST entry and recompute its own hash",
+      "trials": 500,
+      "detected": 0,
+      "detectionRate": 0,
+      "correctlyLocated": 0,
+      "anchorDetected": 500,
+      "anchorRate": 1,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Delete a middle entry",
+      "trials": 500,
+      "detected": 500,
+      "detectionRate": 1,
+      "correctlyLocated": 500,
+      "anchorDetected": 500,
+      "anchorRate": 1,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Delete the last entry (truncate)",
+      "trials": 500,
+      "detected": 0,
+      "detectionRate": 0,
+      "correctlyLocated": 0,
+      "anchorDetected": 500,
+      "anchorRate": 1,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Swap contents of two adjacent entries",
+      "trials": 500,
+      "detected": 500,
+      "detectionRate": 1,
+      "correctlyLocated": 500,
+      "anchorDetected": 2,
+      "anchorRate": 0.004,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Insert forged entry (later entries renumbered)",
+      "trials": 500,
+      "detected": 500,
+      "detectionRate": 1,
+      "correctlyLocated": 500,
+      "anchorDetected": 500,
+      "anchorRate": 1,
+      "eitherRate": 1
+    },
+    {
+      "scenario": "Full rewrite: edit entry and re-hash all later entries",
+      "trials": 500,
+      "detected": 0,
+      "detectionRate": 0,
+      "correctlyLocated": 0,
+      "anchorDetected": 500,
+      "anchorRate": 1,
+      "eitherRate": 1
+    }
+  ],
+  "perf": [
+    {
+      "entries": 1000,
+      "verifyMsMedian": 2.4290000000000873,
+      "entriesPerSec": 411692,
+      "appendMsPerEntry": 0.004157100000000355
+    },
+    {
+      "entries": 10000,
+      "verifyMsMedian": 23.094699999999648,
+      "entriesPerSec": 433000,
+      "appendMsPerEntry": 0.004523099999999977
+    },
+    {
+      "entries": 100000,
+      "verifyMsMedian": 247.66020000000026,
+      "entriesPerSec": 403779,
+      "appendMsPerEntry": 0.004116839999999993
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrrr}
+\hline
+Method & MAE & RMSE & MASE & 7-day total MAE & Under (\%) & Shortfall \\
+\hline
+Chronos-2 (zero-shot) & 1.31 & 4.09 & 0.54 & 8.91 & 66.2 & 8.83 \\
+Moving average (28 d) & 2.25 & 3.93 & 0.94 & 8.38 & 40.0 & 4.16 \\
+Moving average (7 d) & 2.29 & 4.11 & 0.95 & 9.72 & 41.2 & 4.64 \\
+Historical mean & 2.34 & 3.90 & 0.97 & 8.15 & 37.5 & 3.64 \\
+Naive (last value) & 2.40 & 6.12 & 0.96 & 16.51 & 62.5 & 8.50 \\
+Seasonal naive (lag 7) & 2.43 & 5.56 & 1.00 & 9.72 & 41.2 & 4.64 \\
+Chronos-2 q0.9 (planning) & 5.27 & 6.16 & 2.11 & 28.59 & 6.2 & 0.69 \\
+\hline
+\end{tabular}
