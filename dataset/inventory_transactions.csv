@@ -1,0 +1,19 @@
+transaction_id,date,product_id,product,action,quantity,quantity_change,reason
+ITXN20261002100149379068,2026-10-02 10:01:49,3,Office Chair,sell,1,-1,Customer sale
+ITXN20261002100329132717,2026-10-02 10:03:29,9,Headphones,sell,1,-1,Customer sale
+ITXN20261002193029791282,2026-10-02 19:30:29,1,Wireless Mouse,damaged,5,-5,"Not working -3, Boxes are damaged -2"
+ITXN20261007193624397839,2026-10-07 19:36:24,1,Wireless Mouse,adjustment,20,20,Stock adjustment
+ITXN20261008205523304038,2026-10-08 20:55:23,1,Wireless Mouse,damaged,4,-4,Rain
+ITXN20261008205601328537,2026-10-08 20:56:01,10,Bluetooth earbuds,sell,1,-1,Customer purchase
+ITXN20261009083713603818,2026-10-09 08:37:13,5,Bluetooth Speaker,sell,1,-1,New Sale
+ITXN20261009083713610300,2026-10-09 08:37:13,9,Headphones,sell,1,-1,New Sale
+ITXN20261009185449863487,2026-10-09 18:54:49,2,Laptop,sell,1,-1,New Sale
+ITXN20261009185449876814,2026-10-09 18:54:49,4,USB Cable,sell,1,-1,New Sale
+ITXN20261010185418866147,2026-10-10 18:54:18,1,Wireless Mouse,sell,1,-1,New Sale
+ITXN20261010185418881963,2026-10-10 18:54:18,8,Webcam,sell,1,-1,New Sale
+ITXN20261011201215968634,2026-10-11 20:12:15,1,Wireless Mouse,sell,24,-24,New Sale
+ITXN20261012105646159869,2026-10-12 10:56:46,5,Bluetooth Speaker,purchase_order_received,1,1,Received purchase order PO20261012105319671971
+ITXN20261012105646163476,2026-10-12 10:56:46,1,Wireless Mouse,purchase_order_received,1,1,Received purchase order PO20261012105319671971
+ITXN20261012105646164960,2026-10-12 10:56:46,9,Headphones,purchase_order_received,1,1,Received purchase order PO20261012105319671971
+ITXN20261014193256914145,2026-10-14 19:32:56,1,Wireless Mouse,sell,1,-1,New Sale
+ITXN20261014193256921856,2026-10-14 19:32:56,2,Laptop,sell,1,-1,New Sale
