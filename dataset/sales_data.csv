@@ -1,0 +1,323 @@
+date,product_id,product,category,quantity,unit_price,discount_percent,revenue,transaction_id
+2026-01-01,8,Webcam,Electronics,12.0,2199.0,0.0,26388.0,TXN0040
+2026-01-01,1,Wireless Mouse,Electronics,6.0,599.0,0.0,3594.0,TXN0105
+2026-01-01,9,Headphones,Electronics,5.0,1799.0,0.0,8995.0,TXN0140
+2026-01-01,3,Office Chair,Furniture,7.0,3200.0,5.0,21280.0,TXN0245
+2026-01-01,9,Headphones,Electronics,11.0,1799.0,10.0,17810.1,TXN0270
+2026-01-02,5,Bluetooth Speaker,Electronics,13.0,2499.0,0.0,32487.0,TXN0008
+2026-01-03,9,Headphones,Electronics,11.0,1799.0,0.0,19789.0,TXN0037
+2026-01-03,9,Headphones,Electronics,9.0,1799.0,0.0,16191.0,TXN0211
+2026-01-04,5,Bluetooth Speaker,Electronics,12.0,2499.0,10.0,26989.2,TXN0227
+2026-01-05,8,Webcam,Electronics,12.0,2199.0,10.0,23749.2,TXN0184
+2026-01-05,8,Webcam,Electronics,2.0,2199.0,0.0,4398.0,TXN0215
+2026-01-06,10,Notebook,Stationery,13.0,99.0,0.0,1287.0,TXN0260
+2026-01-07,2,Laptop,Electronics,12.0,45000.0,0.0,540000.0,TXN0001
+2026-01-07,7,Desk Lamp,Furniture,3.0,899.0,0.0,2697.0,TXN0116
+2026-01-07,4,USB Cable,Accessories,11.0,299.0,0.0,3289.0,TXN0122
+2026-01-07,3,Office Chair,Furniture,1.0,3200.0,0.0,3200.0,TXN0148
+2026-01-07,10,Notebook,Stationery,15.0,99.0,0.0,1485.0,TXN0192
+2026-01-08,1,Wireless Mouse,Electronics,2.0,599.0,0.0,1198.0,TXN0004
+2026-01-08,6,Keyboard,Electronics,2.0,1299.0,0.0,2598.0,TXN0126
+2026-01-08,1,Wireless Mouse,Electronics,4.0,599.0,0.0,2396.0,TXN0186
+2026-01-09,4,USB Cable,Accessories,13.0,299.0,0.0,3887.0,TXN0025
+2026-01-10,9,Headphones,Electronics,14.0,1799.0,0.0,25186.0,TXN0109
+2026-01-10,7,Desk Lamp,Furniture,14.0,899.0,5.0,11956.7,TXN0119
+2026-01-10,8,Webcam,Electronics,3.0,2199.0,10.0,5937.3,TXN0295
+2026-01-11,3,Office Chair,Furniture,5.0,3200.0,0.0,16000.0,TXN0111
+2026-01-11,10,Notebook,Stationery,13.0,99.0,0.0,1287.0,TXN0261
+2026-01-13,2,Laptop,Electronics,14.0,45000.0,0.0,630000.0,TXN0033
+2026-01-13,2,Laptop,Electronics,11.0,45000.0,10.0,445500.0,TXN0071
+2026-01-14,8,Webcam,Electronics,11.0,2199.0,0.0,24189.0,TXN0065
+2026-01-14,8,Webcam,Electronics,4.0,2199.0,0.0,8796.0,TXN0273
+2026-01-15,4,USB Cable,Accessories,4.0,299.0,10.0,1076.4,TXN0047
+2026-01-15,3,Office Chair,Furniture,9.0,3200.0,0.0,28800.0,TXN0082
+2026-01-16,2,Laptop,Electronics,3.0,45000.0,0.0,135000.0,TXN0252
+2026-01-17,10,Notebook,Stationery,7.0,99.0,5.0,658.35,TXN0035
+2026-01-17,4,USB Cable,Accessories,7.0,299.0,5.0,1988.35,TXN0166
+2026-01-18,3,Office Chair,Furniture,10.0,3200.0,0.0,32000.0,TXN0083
+2026-01-18,6,Keyboard,Electronics,9.0,1299.0,0.0,11691.0,TXN0198
+2026-01-19,6,Keyboard,Electronics,9.0,1299.0,0.0,11691.0,TXN0059
+2026-01-19,2,Laptop,Electronics,9.0,45000.0,0.0,405000.0,TXN0092
+2026-01-19,8,Webcam,Electronics,11.0,2199.0,0.0,24189.0,TXN0248
+2026-01-21,10,Notebook,Stationery,7.0,99.0,10.0,623.7,TXN0086
+2026-01-21,9,Headphones,Electronics,3.0,1799.0,0.0,5397.0,TXN0164
+2026-01-22,2,Laptop,Electronics,12.0,45000.0,5.0,513000.0,TXN0048
+2026-01-22,5,Bluetooth Speaker,Electronics,4.0,2499.0,0.0,9996.0,TXN0236
+2026-01-23,9,Headphones,Electronics,10.0,1799.0,5.0,17090.5,TXN0003
+2026-01-24,1,Wireless Mouse,Electronics,15.0,599.0,0.0,8985.0,TXN0072
+2026-01-24,6,Keyboard,Electronics,14.0,1299.0,0.0,18186.0,TXN0146
+2026-01-24,8,Webcam,Electronics,8.0,2199.0,0.0,17592.0,TXN0264
+2026-01-25,7,Desk Lamp,Furniture,6.0,899.0,0.0,5394.0,TXN0011
+2026-01-26,8,Webcam,Electronics,9.0,2199.0,5.0,18801.45,TXN0297
+2026-01-27,4,USB Cable,Accessories,12.0,299.0,0.0,3588.0,TXN0195
+2026-01-27,8,Webcam,Electronics,14.0,2199.0,0.0,30786.0,TXN0230
+2026-01-29,1,Wireless Mouse,Electronics,2.0,599.0,0.0,1198.0,TXN0108
+2026-01-30,5,Bluetooth Speaker,Electronics,15.0,2499.0,0.0,37485.0,TXN0099
+2026-01-30,7,Desk Lamp,Furniture,9.0,899.0,0.0,8091.0,TXN0250
+2026-01-31,10,Notebook,Stationery,13.0,99.0,10.0,1158.3,TXN0196
+2026-01-31,4,USB Cable,Accessories,12.0,299.0,0.0,3588.0,TXN0221
+2026-01-31,6,Keyboard,Electronics,12.0,1299.0,10.0,14029.2,TXN0222
+2026-02-01,4,USB Cable,Accessories,8.0,299.0,0.0,2392.0,TXN0155
+2026-02-01,8,Webcam,Electronics,8.0,2199.0,0.0,17592.0,TXN0254
+2026-02-02,9,Headphones,Electronics,4.0,1799.0,5.0,6836.2,TXN0137
+2026-02-03,9,Headphones,Electronics,12.0,1799.0,10.0,19429.2,TXN0061
+2026-02-03,9,Headphones,Electronics,15.0,1799.0,0.0,26985.0,TXN0274
+2026-02-05,5,Bluetooth Speaker,Electronics,4.0,2499.0,10.0,8996.4,TXN0029
+2026-02-05,4,USB Cable,Accessories,9.0,299.0,5.0,2556.45,TXN0032
+2026-02-06,1,Wireless Mouse,Electronics,7.0,599.0,0.0,4193.0,TXN0298
+2026-02-08,1,Wireless Mouse,Electronics,3.0,599.0,10.0,1617.3,TXN0235
+2026-02-09,4,USB Cable,Accessories,6.0,299.0,0.0,1794.0,TXN0043
+2026-02-09,9,Headphones,Electronics,5.0,1799.0,0.0,8995.0,TXN0100
+2026-02-10,5,Bluetooth Speaker,Electronics,13.0,2499.0,0.0,32487.0,TXN0118
+2026-02-10,8,Webcam,Electronics,12.0,2199.0,5.0,25068.6,TXN0159
+2026-02-11,4,USB Cable,Accessories,8.0,299.0,5.0,2272.4,TXN0022
+2026-02-11,5,Bluetooth Speaker,Electronics,12.0,2499.0,5.0,28488.6,TXN0106
+2026-02-11,4,USB Cable,Accessories,13.0,299.0,0.0,3887.0,TXN0115
+2026-02-11,2,Laptop,Electronics,5.0,45000.0,0.0,225000.0,TXN0191
+2026-02-12,6,Keyboard,Electronics,10.0,1299.0,10.0,11691.0,TXN0190
+2026-02-14,4,USB Cable,Accessories,9.0,299.0,0.0,2691.0,TXN0244
+2026-02-15,9,Headphones,Electronics,9.0,1799.0,0.0,16191.0,TXN0041
+2026-02-16,8,Webcam,Electronics,1.0,2199.0,0.0,2199.0,TXN0180
+2026-02-16,6,Keyboard,Electronics,8.0,1299.0,0.0,10392.0,TXN0208
+2026-02-16,5,Bluetooth Speaker,Electronics,10.0,2499.0,5.0,23740.5,TXN0263
+2026-02-18,7,Desk Lamp,Furniture,2.0,899.0,0.0,1798.0,TXN0063
+2026-02-18,3,Office Chair,Furniture,5.0,3200.0,0.0,16000.0,TXN0078
+2026-02-19,3,Office Chair,Furniture,4.0,3200.0,5.0,12160.0,TXN0223
+2026-02-20,9,Headphones,Electronics,12.0,1799.0,10.0,19429.2,TXN0006
+2026-02-20,7,Desk Lamp,Furniture,2.0,899.0,10.0,1618.2,TXN0194
+2026-02-21,4,USB Cable,Accessories,14.0,299.0,5.0,3976.7,TXN0120
+2026-02-22,1,Wireless Mouse,Electronics,14.0,599.0,5.0,7966.7,TXN0168
+2026-02-23,10,Notebook,Stationery,12.0,99.0,0.0,1188.0,TXN0101
+2026-02-23,2,Laptop,Electronics,11.0,45000.0,0.0,495000.0,TXN0242
+2026-02-24,7,Desk Lamp,Furniture,15.0,899.0,10.0,12136.5,TXN0052
+2026-02-25,10,Notebook,Stationery,8.0,99.0,0.0,792.0,TXN0189
+2026-02-26,7,Desk Lamp,Furniture,8.0,899.0,10.0,6472.8,TXN0007
+2026-02-26,10,Notebook,Stationery,1.0,99.0,0.0,99.0,TXN0057
+2026-02-26,10,Notebook,Stationery,8.0,99.0,0.0,792.0,TXN0173
+2026-02-27,4,USB Cable,Accessories,3.0,299.0,0.0,897.0,TXN0002
+2026-02-27,4,USB Cable,Accessories,2.0,299.0,0.0,598.0,TXN0055
+2026-02-27,5,Bluetooth Speaker,Electronics,13.0,2499.0,0.0,32487.0,TXN0147
+2026-02-27,10,Notebook,Stationery,13.0,99.0,10.0,1158.3,TXN0238
+2026-02-28,1,Wireless Mouse,Electronics,2.0,599.0,0.0,1198.0,TXN0058
+2026-02-28,5,Bluetooth Speaker,Electronics,6.0,2499.0,0.0,14994.0,TXN0226
+2026-03-01,2,Laptop,Electronics,14.0,45000.0,0.0,630000.0,TXN0017
+2026-03-01,7,Desk Lamp,Furniture,14.0,899.0,5.0,11956.7,TXN0292
+2026-03-03,2,Laptop,Electronics,12.0,45000.0,5.0,513000.0,TXN0212
+2026-03-04,2,Laptop,Electronics,6.0,45000.0,0.0,270000.0,TXN0094
+2026-03-04,7,Desk Lamp,Furniture,3.0,899.0,0.0,2697.0,TXN0152
+2026-03-05,2,Laptop,Electronics,4.0,45000.0,0.0,180000.0,TXN0067
+2026-03-06,10,Notebook,Stationery,1.0,99.0,0.0,99.0,TXN0258
+2026-03-07,4,USB Cable,Accessories,1.0,299.0,5.0,284.05,TXN0131
+2026-03-08,8,Webcam,Electronics,13.0,2199.0,0.0,28587.0,TXN0160
+2026-03-08,6,Keyboard,Electronics,6.0,1299.0,0.0,7794.0,TXN0209
+2026-03-09,10,Notebook,Stationery,13.0,99.0,0.0,1287.0,TXN0012
+2026-03-09,9,Headphones,Electronics,12.0,1799.0,10.0,19429.2,TXN0030
+2026-03-09,3,Office Chair,Furniture,9.0,3200.0,10.0,25920.0,TXN0051
+2026-03-09,4,USB Cable,Accessories,7.0,299.0,0.0,2093.0,TXN0089
+2026-03-09,9,Headphones,Electronics,3.0,1799.0,0.0,5397.0,TXN0093
+2026-03-10,7,Desk Lamp,Furniture,2.0,899.0,0.0,1798.0,TXN0026
+2026-03-10,9,Headphones,Electronics,13.0,1799.0,0.0,23387.0,TXN0038
+2026-03-10,3,Office Chair,Furniture,14.0,3200.0,0.0,44800.0,TXN0251
+2026-03-11,4,USB Cable,Accessories,6.0,299.0,0.0,1794.0,TXN0163
+2026-03-11,8,Webcam,Electronics,5.0,2199.0,0.0,10995.0,TXN0220
+2026-03-11,7,Desk Lamp,Furniture,9.0,899.0,10.0,7281.9,TXN0255
+2026-03-12,3,Office Chair,Furniture,1.0,3200.0,0.0,3200.0,TXN0228
+2026-03-12,2,Laptop,Electronics,13.0,45000.0,5.0,555750.0,TXN0284
+2026-03-13,7,Desk Lamp,Furniture,8.0,899.0,0.0,7192.0,TXN0018
+2026-03-13,3,Office Chair,Furniture,8.0,3200.0,0.0,25600.0,TXN0069
+2026-03-13,2,Laptop,Electronics,15.0,45000.0,5.0,641250.0,TXN0205
+2026-03-14,2,Laptop,Electronics,9.0,45000.0,10.0,364500.0,TXN0145
+2026-03-14,10,Notebook,Stationery,2.0,99.0,0.0,198.0,TXN0225
+2026-03-14,10,Notebook,Stationery,8.0,99.0,5.0,752.4,TXN0231
+2026-03-15,4,USB Cable,Accessories,12.0,299.0,0.0,3588.0,TXN0247
+2026-03-16,9,Headphones,Electronics,12.0,1799.0,0.0,21588.0,TXN0229
+2026-03-16,8,Webcam,Electronics,9.0,2199.0,0.0,19791.0,TXN0280
+2026-03-17,2,Laptop,Electronics,7.0,45000.0,0.0,315000.0,TXN0039
+2026-03-18,6,Keyboard,Electronics,13.0,1299.0,5.0,16042.65,TXN0171
+2026-03-18,5,Bluetooth Speaker,Electronics,14.0,2499.0,10.0,31487.4,TXN0286
+2026-03-20,6,Keyboard,Electronics,14.0,1299.0,0.0,18186.0,TXN0121
+2026-03-21,4,USB Cable,Accessories,7.0,299.0,0.0,2093.0,TXN0053
+2026-03-21,3,Office Chair,Furniture,9.0,3200.0,0.0,28800.0,TXN0277
+2026-03-22,10,Notebook,Stationery,4.0,99.0,5.0,376.2,TXN0027
+2026-03-22,1,Wireless Mouse,Electronics,1.0,599.0,0.0,599.0,TXN0080
+2026-03-23,10,Notebook,Stationery,13.0,99.0,5.0,1222.65,TXN0157
+2026-03-23,1,Wireless Mouse,Electronics,12.0,599.0,5.0,6828.6,TXN0293
+2026-03-24,10,Notebook,Stationery,8.0,99.0,0.0,792.0,TXN0045
+2026-03-24,5,Bluetooth Speaker,Electronics,14.0,2499.0,0.0,34986.0,TXN0204
+2026-03-24,5,Bluetooth Speaker,Electronics,2.0,2499.0,5.0,4748.1,TXN0269
+2026-03-25,7,Desk Lamp,Furniture,4.0,899.0,5.0,3416.2,TXN0181
+2026-03-26,7,Desk Lamp,Furniture,5.0,899.0,0.0,4495.0,TXN0123
+2026-03-26,3,Office Chair,Furniture,7.0,3200.0,5.0,21280.0,TXN0266
+2026-03-26,10,Notebook,Stationery,14.0,99.0,0.0,1386.0,TXN0296
+2026-03-27,7,Desk Lamp,Furniture,6.0,899.0,0.0,5394.0,TXN0265
+2026-03-28,4,USB Cable,Accessories,2.0,299.0,0.0,598.0,TXN0010
+2026-03-28,7,Desk Lamp,Furniture,11.0,899.0,5.0,9394.55,TXN0175
+2026-03-28,6,Keyboard,Electronics,13.0,1299.0,5.0,16042.65,TXN0182
+2026-03-28,7,Desk Lamp,Furniture,1.0,899.0,5.0,854.05,TXN0207
+2026-03-29,7,Desk Lamp,Furniture,5.0,899.0,0.0,4495.0,TXN0009
+2026-03-29,8,Webcam,Electronics,3.0,2199.0,0.0,6597.0,TXN0232
+2026-03-30,1,Wireless Mouse,Electronics,9.0,599.0,5.0,5121.45,TXN0197
+2026-03-31,5,Bluetooth Speaker,Electronics,11.0,2499.0,10.0,24740.1,TXN0124
+2026-03-31,1,Wireless Mouse,Electronics,4.0,599.0,0.0,2396.0,TXN0185
+2026-04-01,7,Desk Lamp,Furniture,7.0,899.0,5.0,5978.35,TXN0064
+2026-04-01,2,Laptop,Electronics,13.0,45000.0,10.0,526500.0,TXN0113
+2026-04-02,1,Wireless Mouse,Electronics,4.0,599.0,0.0,2396.0,TXN0112
+2026-04-03,2,Laptop,Electronics,15.0,45000.0,0.0,675000.0,TXN0046
+2026-04-03,9,Headphones,Electronics,10.0,1799.0,5.0,17090.5,TXN0272
+2026-04-04,4,USB Cable,Accessories,7.0,299.0,0.0,2093.0,TXN0133
+2026-04-05,3,Office Chair,Furniture,6.0,3200.0,0.0,19200.0,TXN0019
+2026-04-08,3,Office Chair,Furniture,1.0,3200.0,5.0,3040.0,TXN0075
+2026-04-08,10,Notebook,Stationery,8.0,99.0,0.0,792.0,TXN0170
+2026-04-09,2,Laptop,Electronics,15.0,45000.0,10.0,607500.0,TXN0130
+2026-04-09,4,USB Cable,Accessories,12.0,299.0,0.0,3588.0,TXN0165
+2026-04-09,7,Desk Lamp,Furniture,11.0,899.0,0.0,9889.0,TXN0294
+2026-04-13,4,USB Cable,Accessories,15.0,299.0,0.0,4485.0,TXN0074
+2026-04-14,1,Wireless Mouse,Electronics,12.0,599.0,0.0,7188.0,TXN0066
+2026-04-14,4,USB Cable,Accessories,2.0,299.0,10.0,538.2,TXN0084
+2026-04-14,6,Keyboard,Electronics,12.0,1299.0,0.0,15588.0,TXN0136
+2026-04-14,4,USB Cable,Accessories,12.0,299.0,0.0,3588.0,TXN0216
+2026-04-15,3,Office Chair,Furniture,8.0,3200.0,5.0,24320.0,TXN0073
+2026-04-15,9,Headphones,Electronics,2.0,1799.0,0.0,3598.0,TXN0278
+2026-04-16,8,Webcam,Electronics,1.0,2199.0,0.0,2199.0,TXN0271
+2026-04-17,8,Webcam,Electronics,15.0,2199.0,10.0,29686.5,TXN0150
+2026-04-17,9,Headphones,Electronics,10.0,1799.0,10.0,16191.0,TXN0237
+2026-04-18,5,Bluetooth Speaker,Electronics,5.0,2499.0,0.0,12495.0,TXN0183
+2026-04-18,1,Wireless Mouse,Electronics,14.0,599.0,5.0,7966.7,TXN0199
+2026-04-19,2,Laptop,Electronics,4.0,45000.0,0.0,180000.0,TXN0153
+2026-04-21,4,USB Cable,Accessories,13.0,299.0,10.0,3498.3,TXN0141
+2026-04-21,2,Laptop,Electronics,6.0,45000.0,5.0,256500.0,TXN0200
+2026-04-21,1,Wireless Mouse,Electronics,12.0,599.0,0.0,7188.0,TXN0257
+2026-04-22,6,Keyboard,Electronics,10.0,1299.0,10.0,11691.0,TXN0129
+2026-04-22,5,Bluetooth Speaker,Electronics,8.0,2499.0,0.0,19992.0,TXN0174
+2026-04-22,3,Office Chair,Furniture,3.0,3200.0,10.0,8640.0,TXN0201
+2026-04-23,3,Office Chair,Furniture,14.0,3200.0,10.0,40320.0,TXN0095
+2026-04-23,5,Bluetooth Speaker,Electronics,2.0,2499.0,0.0,4998.0,TXN0162
+2026-04-23,8,Webcam,Electronics,2.0,2199.0,10.0,3958.2,TXN0256
+2026-04-24,2,Laptop,Electronics,13.0,45000.0,10.0,526500.0,TXN0070
+2026-04-24,8,Webcam,Electronics,11.0,2199.0,0.0,24189.0,TXN0143
+2026-04-25,9,Headphones,Electronics,3.0,1799.0,5.0,5127.15,TXN0068
+2026-04-26,7,Desk Lamp,Furniture,15.0,899.0,5.0,12810.75,TXN0239
+2026-04-27,5,Bluetooth Speaker,Electronics,5.0,2499.0,5.0,11870.25,TXN0076
+2026-04-27,1,Wireless Mouse,Electronics,2.0,599.0,0.0,1198.0,TXN0268
+2026-04-27,7,Desk Lamp,Furniture,15.0,899.0,0.0,13485.0,TXN0290
+2026-04-28,5,Bluetooth Speaker,Electronics,6.0,2499.0,0.0,14994.0,TXN0090
+2026-04-28,1,Wireless Mouse,Electronics,10.0,599.0,10.0,5391.0,TXN0091
+2026-04-29,9,Headphones,Electronics,1.0,1799.0,10.0,1619.1,TXN0154
+2026-04-29,4,USB Cable,Accessories,10.0,299.0,10.0,2691.0,TXN0206
+2026-04-29,2,Laptop,Electronics,2.0,45000.0,0.0,90000.0,TXN0279
+2026-04-30,10,Notebook,Stationery,9.0,99.0,0.0,891.0,TXN0036
+2026-04-30,3,Office Chair,Furniture,15.0,3200.0,0.0,48000.0,TXN0176
+2026-04-30,8,Webcam,Electronics,7.0,2199.0,10.0,13853.7,TXN0203
+2026-05-01,10,Notebook,Stationery,5.0,99.0,0.0,495.0,TXN0246
+2026-05-01,2,Laptop,Electronics,13.0,45000.0,0.0,585000.0,TXN0299
+2026-05-02,10,Notebook,Stationery,4.0,99.0,5.0,376.2,TXN0062
+2026-05-02,9,Headphones,Electronics,13.0,1799.0,0.0,23387.0,TXN0144
+2026-05-02,3,Office Chair,Furniture,11.0,3200.0,0.0,35200.0,TXN0188
+2026-05-03,10,Notebook,Stationery,9.0,99.0,10.0,801.9,TXN0081
+2026-05-03,5,Bluetooth Speaker,Electronics,2.0,2499.0,0.0,4998.0,TXN0233
+2026-05-04,7,Desk Lamp,Furniture,8.0,899.0,0.0,7192.0,TXN0281
+2026-05-06,9,Headphones,Electronics,5.0,1799.0,0.0,8995.0,TXN0103
+2026-05-06,7,Desk Lamp,Furniture,2.0,899.0,10.0,1618.2,TXN0234
+2026-05-10,4,USB Cable,Accessories,10.0,299.0,0.0,2990.0,TXN0005
+2026-05-10,5,Bluetooth Speaker,Electronics,5.0,2499.0,5.0,11870.25,TXN0135
+2026-05-10,10,Notebook,Stationery,7.0,99.0,10.0,623.7,TXN0158
+2026-05-10,6,Keyboard,Electronics,5.0,1299.0,0.0,6495.0,TXN0285
+2026-05-13,8,Webcam,Electronics,8.0,2199.0,0.0,17592.0,TXN0054
+2026-05-13,8,Webcam,Electronics,11.0,2199.0,5.0,22979.55,TXN0262
+2026-05-14,10,Notebook,Stationery,6.0,99.0,0.0,594.0,TXN0087
+2026-05-14,1,Wireless Mouse,Electronics,15.0,599.0,10.0,8086.5,TXN0132
+2026-05-14,5,Bluetooth Speaker,Electronics,8.0,2499.0,0.0,19992.0,TXN0161
+2026-05-16,9,Headphones,Electronics,15.0,1799.0,0.0,26985.0,TXN0044
+2026-05-17,2,Laptop,Electronics,13.0,45000.0,0.0,585000.0,TXN0049
+2026-05-17,10,Notebook,Stationery,1.0,99.0,5.0,94.05,TXN0177
+2026-05-18,8,Webcam,Electronics,2.0,2199.0,5.0,4178.1,TXN0013
+2026-05-18,7,Desk Lamp,Furniture,12.0,899.0,10.0,9709.2,TXN0172
+2026-05-18,8,Webcam,Electronics,8.0,2199.0,0.0,17592.0,TXN0288
+2026-05-19,6,Keyboard,Electronics,8.0,1299.0,5.0,9872.4,TXN0167
+2026-05-21,7,Desk Lamp,Furniture,6.0,899.0,0.0,5394.0,TXN0219
+2026-05-22,2,Laptop,Electronics,5.0,45000.0,10.0,202500.0,TXN0014
+2026-05-22,10,Notebook,Stationery,3.0,99.0,5.0,282.15,TXN0110
+2026-05-22,8,Webcam,Electronics,9.0,2199.0,0.0,19791.0,TXN0218
+2026-05-22,8,Webcam,Electronics,3.0,2199.0,5.0,6267.15,TXN0282
+2026-05-22,6,Keyboard,Electronics,13.0,1299.0,10.0,15198.3,TXN0289
+2026-05-23,8,Webcam,Electronics,13.0,2199.0,0.0,28587.0,TXN0213
+2026-05-25,10,Notebook,Stationery,11.0,99.0,0.0,1089.0,TXN0178
+2026-05-26,10,Notebook,Stationery,5.0,99.0,5.0,470.25,TXN0139
+2026-05-26,10,Notebook,Stationery,15.0,99.0,0.0,1485.0,TXN0253
+2026-05-28,6,Keyboard,Electronics,4.0,1299.0,0.0,5196.0,TXN0015
+2026-05-29,1,Wireless Mouse,Electronics,12.0,599.0,10.0,6469.2,TXN0079
+2026-05-29,4,USB Cable,Accessories,10.0,299.0,0.0,2990.0,TXN0085
+2026-05-29,3,Office Chair,Furniture,5.0,3200.0,0.0,16000.0,TXN0127
+2026-05-30,7,Desk Lamp,Furniture,7.0,899.0,0.0,6293.0,TXN0031
+2026-05-30,7,Desk Lamp,Furniture,12.0,899.0,0.0,10788.0,TXN0169
+2026-05-31,1,Wireless Mouse,Electronics,9.0,599.0,0.0,5391.0,TXN0056
+2026-05-31,5,Bluetooth Speaker,Electronics,13.0,2499.0,10.0,29238.3,TXN0224
+2026-05-31,5,Bluetooth Speaker,Electronics,7.0,2499.0,0.0,17493.0,TXN0240
+2026-06-02,2,Laptop,Electronics,7.0,45000.0,0.0,315000.0,TXN0128
+2026-06-03,4,USB Cable,Accessories,9.0,299.0,0.0,2691.0,TXN0283
+2026-06-06,5,Bluetooth Speaker,Electronics,13.0,2499.0,10.0,29238.3,TXN0096
+2026-06-06,8,Webcam,Electronics,14.0,2199.0,0.0,30786.0,TXN0149
+2026-06-07,5,Bluetooth Speaker,Electronics,13.0,2499.0,10.0,29238.3,TXN0202
+2026-06-08,7,Desk Lamp,Furniture,12.0,899.0,0.0,10788.0,TXN0114
+2026-06-08,10,Notebook,Stationery,1.0,99.0,10.0,89.1,TXN0241
+2026-06-09,6,Keyboard,Electronics,6.0,1299.0,0.0,7794.0,TXN0134
+2026-06-09,1,Wireless Mouse,Electronics,3.0,599.0,0.0,1797.0,TXN0187
+2026-06-09,6,Keyboard,Electronics,12.0,1299.0,5.0,14808.6,TXN0300
+2026-06-10,3,Office Chair,Furniture,3.0,3200.0,5.0,9120.0,TXN0034
+2026-06-10,5,Bluetooth Speaker,Electronics,10.0,2499.0,0.0,24990.0,TXN0249
+2026-06-11,1,Wireless Mouse,Electronics,10.0,599.0,0.0,5990.0,TXN0276
+2026-06-12,10,Notebook,Stationery,3.0,99.0,10.0,267.3,TXN0021
+2026-06-12,2,Laptop,Electronics,7.0,45000.0,0.0,315000.0,TXN0104
+2026-06-13,5,Bluetooth Speaker,Electronics,12.0,2499.0,10.0,26989.2,TXN0023
+2026-06-13,5,Bluetooth Speaker,Electronics,9.0,2499.0,10.0,20241.9,TXN0042
+2026-06-14,7,Desk Lamp,Furniture,8.0,899.0,0.0,7192.0,TXN0028
+2026-06-14,2,Laptop,Electronics,7.0,45000.0,0.0,315000.0,TXN0179
+2026-06-15,8,Webcam,Electronics,12.0,2199.0,5.0,25068.6,TXN0214
+2026-06-17,10,Notebook,Stationery,6.0,99.0,5.0,564.3,TXN0142
+2026-06-18,3,Office Chair,Furniture,8.0,3200.0,10.0,23040.0,TXN0050
+2026-06-18,10,Notebook,Stationery,8.0,99.0,0.0,792.0,TXN0287
+2026-06-19,1,Wireless Mouse,Electronics,4.0,599.0,0.0,2396.0,TXN0016
+2026-06-19,9,Headphones,Electronics,12.0,1799.0,5.0,20508.6,TXN0077
+2026-06-19,5,Bluetooth Speaker,Electronics,2.0,2499.0,0.0,4998.0,TXN0098
+2026-06-19,5,Bluetooth Speaker,Electronics,10.0,2499.0,0.0,24990.0,TXN0217
+2026-06-19,5,Bluetooth Speaker,Electronics,2.0,2499.0,0.0,4998.0,TXN0243
+2026-06-19,5,Bluetooth Speaker,Electronics,7.0,2499.0,10.0,15743.7,TXN0267
+2026-06-20,1,Wireless Mouse,Electronics,14.0,599.0,10.0,7547.4,TXN0097
+2026-06-20,8,Webcam,Electronics,9.0,2199.0,10.0,17811.9,TXN0156
+2026-06-21,5,Bluetooth Speaker,Electronics,8.0,2499.0,0.0,19992.0,TXN0060
+2026-06-21,4,USB Cable,Accessories,12.0,299.0,0.0,3588.0,TXN0088
+2026-06-21,7,Desk Lamp,Furniture,14.0,899.0,0.0,12586.0,TXN0117
+2026-06-22,4,USB Cable,Accessories,14.0,299.0,10.0,3767.4,TXN0259
+2026-06-23,7,Desk Lamp,Furniture,14.0,899.0,10.0,11327.4,TXN0125
+2026-06-23,7,Desk Lamp,Furniture,12.0,899.0,0.0,10788.0,TXN0138
+2026-06-23,10,Notebook,Stationery,15.0,99.0,5.0,1410.75,TXN0193
+2026-06-25,4,USB Cable,Accessories,6.0,299.0,0.0,1794.0,TXN0024
+2026-06-25,4,USB Cable,Accessories,11.0,299.0,0.0,3289.0,TXN0102
+2026-06-28,4,USB Cable,Accessories,7.0,299.0,5.0,1988.35,TXN0151
+2026-06-28,8,Webcam,Electronics,8.0,2199.0,0.0,17592.0,TXN0275
+2026-06-28,4,USB Cable,Accessories,4.0,299.0,10.0,1076.4,TXN0291
+2026-06-29,5,Bluetooth Speaker,Electronics,15.0,2499.0,0.0,37485.0,TXN0020
+2026-06-29,10,Notebook,Stationery,15.0,99.0,0.0,1485.0,TXN0210
+2026-06-30,9,Headphones,Electronics,7.0,1799.0,10.0,11333.7,TXN0107
+2026-10-02,3,Office Chair,Furniture,1.0,3200.0,0.0,3200.0,TXN20261002095203418105
+2026-10-02,3,Office Chair,Furniture,1.0,3200.0,0.0,3200.0,TXN20261002100149368806
+2026-10-02,9,Headphones,Electronics,1.0,1799.0,0.0,1799.0,TXN20261002100329125896
+2026-10-08,10,Bluetooth earbuds,Electronics,1.0,1200.0,0.0,1200.0,TXN20261008205601318859
+2026-10-09,5,Bluetooth Speaker,Electronics,1.0,2499.0,0.0,2499.0,TXN-56722634
+2026-10-09,5,Bluetooth Speaker,Electronics,1.0,2499.0,0.0,2499.0,TXN-5358408F
+2026-10-09,5,Bluetooth Speaker,Electronics,1.0,2499.0,0.0,2499.0,TXN20261009082414286748
+2026-10-09,5,Bluetooth Speaker,Electronics,1.0,2499.0,0.0,2499.0,TXN-7A60EFA1
+2026-10-09,5,Bluetooth Speaker,Electronics,1.0,2499.0,0.0,2499.0,TXN-4F524C58
+2026-10-09,6,Keyboard,Electronics,1.0,1299.0,0.0,1299.0,TXN-502F7804
+2026-10-09,1,Wireless Mouse,Electronics,1.0,800.0,0.0,800.0,TXN-27282FA6
+2026-10-09,5,Bluetooth Speaker,Electronics,1.0,2499.0,0.0,2499.0,TXN-8DA6FCDD
+2026-10-09,5,Bluetooth Speaker,Electronics,1.0,2499.0,0.0,2499.0,TXN-1B4D8045
+2026-10-09,5,Bluetooth Speaker,Electronics,1.0,2499.0,0.0,2499.0,TXN-996C5705
+2026-10-09,9,Headphones,Electronics,1.0,1799.0,0.0,1799.0,TXN-996C5705
+2026-10-09,2,Laptop,Electronics,1.0,45000.0,0.0,45000.0,TXN-6A633AB6
+2026-10-09,4,USB Cable,Accessories,1.0,299.0,0.0,299.0,TXN-6A633AB6
+2026-10-10,1,Wireless Mouse,Electronics,1.0,800.0,8.5,732.0,TXN-86B80669
+2026-10-10,8,Webcam,Electronics,1.0,2199.0,20.0,1759.2,TXN-86B80669
+2026-10-11,1,Wireless Mouse,Electronics,24.0,800.0,0.0,19200.0,TXN-A67785FB
+2026-10-14,1,Wireless Mouse,Electronics,1.0,800.0,0.0,800.0,TXN-E220205C
+2026-10-14,2,Laptop,Electronics,1.0,45000.0,0.0,45000.0,TXN-E220205C
