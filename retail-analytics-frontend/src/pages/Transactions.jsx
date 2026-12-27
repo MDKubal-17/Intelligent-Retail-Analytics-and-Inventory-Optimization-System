@@ -41,7 +41,7 @@ export default function Transactions() {
     }
   }, []);
 
-  const verifyBlockchain = async () => {
+  const verifyHash = async () => {
     try {
       setVerifying(true);
       setVerification(null);
@@ -56,7 +56,7 @@ export default function Transactions() {
     } catch (err) {
       setVerification({
         valid: false,
-        message: err.message || "Unable to verify blockchain.",
+        message: err.message || "Unable to verify Hash-link.",
       });
     } finally {
       setVerifying(false);
@@ -102,11 +102,11 @@ export default function Transactions() {
 
             <button
               type="button"
-              onClick={verifyBlockchain}
+              onClick={verifyHash}
               disabled={verifying}
               className="rounded-lg bg-purple-600 px-4 py-2 text-sm font-semibold text-white hover:bg-purple-700 disabled:opacity-50"
             >
-              {verifying ? "Verifying..." : "Verify Blockchain"}
+              {verifying ? "Verifying..." : "Verify Hash"}
             </button>
           </div>
         </div>
@@ -122,8 +122,8 @@ export default function Transactions() {
           >
             <p className="font-semibold">
               {verification.valid
-                ? "Blockchain verification passed"
-                : "Blockchain verification failed"}
+                ? "Hash verification passed"
+                : "Hash verification failed"}
             </p>
 
             <p className="mt-1 text-sm">{verification.message}</p>
